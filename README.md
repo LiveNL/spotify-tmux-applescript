@@ -6,6 +6,8 @@ To show the artist and name of the current playing track on Spotify in your [tmu
 
 Not the first tmux/spotify code. But an attempt to be as simple as possible.
 
+Write-up: [Spotify track & artist in your tmux statusbar](https://jordiwippert.nl/posts/2023-03-16-spotify-track-and-artist/)
+
 ## Requirements
 
 - macOS (as we use applescript)
